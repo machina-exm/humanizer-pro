@@ -1,0 +1,12 @@
+{
+  "name": "humanizer-pro",
+  "version": "1.0.0",
+  "description": "Deterministic + editorial AI-slop killer for coding agents. Zero external deps, local 0-100 slop scorer, fact preservation guard, 5 style modes, and PostToolUse hook.",
+  "author": {
+    "name": "Machina",
+    "url": "https://github.com/machina-exm"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/machina-exm/humanizer-pro",
+  "keywords": ["agent-skills", "humanizer", "anti-slop", "writing", "claude-code", "codex"]
+}

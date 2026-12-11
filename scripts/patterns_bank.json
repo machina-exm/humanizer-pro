@@ -1,0 +1,290 @@
+{
+  "version": "1.0.0",
+  "description": "Deterministic anti-slop pattern bank for humanizer-pro (zero external deps, Python re compatible).",
+  "context_allowlists": {
+    "technical-docs": [
+      "lex-robust",
+      "lex-ecosystem",
+      "lex-seamless",
+      "lex-scalable",
+      "lex-comprehensive",
+      "lex-leverage",
+      "lex-streamline",
+      "lex-intricate"
+    ]
+  },
+  "rules": [
+    {
+      "id": "open-rapidly-evolving",
+      "category": "structural",
+      "tier": 1,
+      "weight": 12,
+      "pattern": "\\bin today['’]?s (?:fast[- ]paced|rapidly evolving|ever[- ]changing|digital|modern) (?:world|landscape|era|environment)\\b",
+      "why": "Classic AI throat-clearing opener"
+    },
+    {
+      "id": "open-in-an-era",
+      "category": "structural",
+      "tier": 1,
+      "weight": 10,
+      "pattern": "(?m)^\\s*(?:in an era (?:where|of)|as we navigate|when it comes to)\\b",
+      "why": "Generic throat-clearing opener"
+    },
+    {
+      "id": "open-changes-everything",
+      "category": "structural",
+      "tier": 1,
+      "weight": 12,
+      "pattern": "(?m)^\\s*(?:this changes everything|ai just changed forever|stop scrolling|here['’]?s why this matters)\\b",
+      "why": "Burned AI hype opener"
+    },
+    {
+      "id": "open-fake-insider",
+      "category": "structural",
+      "tier": 1,
+      "weight": 10,
+      "pattern": "(?m)^\\s*(?:most people don['’]?t realize|what nobody (?:is talking about|tells you)|the secret nobody talks about|hot take\\s*:|unpopular opinion\\s*:)\\b",
+      "why": "Fake-insider / engagement-bait opener"
+    },
+    {
+      "id": "open-lets-dive",
+      "category": "structural",
+      "tier": 1,
+      "weight": 10,
+      "pattern": "\\b(?:let['’]?s dive (?:right )?in|without further ado|buckle up)\\b",
+      "why": "AI filler transition"
+    },
+    {
+      "id": "struct-not-just-but",
+      "category": "structural",
+      "tier": 1,
+      "weight": 12,
+      "pattern": "\\b(?:it['’]?s|this is|they['’]?re|that['’]?s|we['’]?re)\\s+not\\s+(?:just|merely|simply|only)\\s+[^.!?\\n]{2,80}?(?:—|--|;|,|\\.)\\s*(?:it['’]?s|this is|they['’]?re|that['’]?s|but\\b)",
+      "why": "Antithesis negation frame ('it's not just X — it's Y')"
+    },
+    {
+      "id": "struct-isnt-about",
+      "category": "structural",
+      "tier": 1,
+      "weight": 12,
+      "pattern": "\\b(?:isn['’]?t|aren['’]?t|wasn['’]?t|is not)\\s+(?:just\\s+)?about\\s+[^.!?\\n]{2,70}?(?:—|--|;|,|\\.)\\s*(?:it['’]?s|they['’]?re|but)\\s+about\\b",
+      "why": "Binary contrast frame ('isn't about X, it's about Y')"
+    },
+    {
+      "id": "struct-more-than-just",
+      "category": "structural",
+      "tier": 1,
+      "weight": 10,
+      "pattern": "\\bmore than just (?:a|an) [a-z\\s]{2,40}(?:,|—|;)\\s*it['’]?s\\b",
+      "why": "Inflated contrast template ('more than just a X, it's Y')"
+    },
+    {
+      "id": "struct-heres-the-kicker",
+      "category": "structural",
+      "tier": 1,
+      "weight": 10,
+      "pattern": "\\bhere['’]?s (?:the kicker|the thing|the truth|the reality|the catch|the secret)\\b",
+      "why": "Top AI transition cliché"
+    },
+    {
+      "id": "struct-trailing-participle",
+      "category": "structural",
+      "tier": 1,
+      "weight": 11,
+      "pattern": ",\\s*(?:underscoring|highlighting|reflecting|demonstrating|showcasing|emphasizing|illustrating|signaling|cementing|fostering|paving the way for|serving as a testament to)\\s+(?:the\\s+|a\\s+|how\\s+|why\\s+|its\\s+|their\\s+)",
+      "why": "Trailing -ing significance participle (Wikipedia AI writing tell)"
+    },
+    {
+      "id": "struct-recap-closer",
+      "category": "structural",
+      "tier": 1,
+      "weight": 10,
+      "pattern": "(?m)^\\s*(?:in conclusion,|to summarize,|in summary,|ultimately,|at the end of the day,|all in all,)\\b",
+      "why": "Generic essay recap closer"
+    },
+    {
+      "id": "struct-future-belongs",
+      "category": "structural",
+      "tier": 1,
+      "weight": 10,
+      "pattern": "\\b(?:the future belongs to|only time will tell|the question isn['’]?t whether|a testament to|stands as a beacon)\\b",
+      "why": "Fake-profound AI cliché"
+    },
+    {
+      "id": "struct-vague-authority",
+      "category": "structural",
+      "tier": 1,
+      "weight": 8,
+      "pattern": "\\b(?:experts (?:say|agree|warn|note)|industry leaders (?:are )?(?:increasingly )?(?:recognizing|adopting|turning)|observers note|many commentators)\\b",
+      "why": "Vague unnamed authority"
+    },
+    {
+      "id": "struct-chatbot-residue",
+      "category": "formatting",
+      "tier": 1,
+      "weight": 15,
+      "pattern": "^\\s*(?:certainly!|absolutely!|great question!|of course!|sure thing!)|\\bi hope this helps\\b|\\bfeel free to (?:reach out|ask|let me know)\\b|utm_source=chatgpt",
+      "why": "Chatbot conversation residue or AI referral link"
+    },
+    {
+      "id": "lex-delve",
+      "category": "lexical",
+      "tier": 2,
+      "weight": 7,
+      "pattern": "\\bdelv(?:e|es|ed|ing)\\b",
+      "why": "High-frequency AI buzzword ('delve')"
+    },
+    {
+      "id": "lex-tapestry",
+      "category": "lexical",
+      "tier": 2,
+      "weight": 7,
+      "pattern": "\\b(?:tapestry|symphony|kaleidoscope|labyrinth|crucible)\\b",
+      "why": "Overwrought AI metaphor noun"
+    },
+    {
+      "id": "lex-game-changing",
+      "category": "lexical",
+      "tier": 2,
+      "weight": 6,
+      "pattern": "\\b(?:game[- ]chang(?:er|ing)|groundbreaking|revolutionary|paradigm shift|transformative|unprecedented)\\b",
+      "why": "Inflated AI hype adjective"
+    },
+    {
+      "id": "lex-unlock-unleash",
+      "category": "lexical",
+      "tier": 2,
+      "weight": 5,
+      "pattern": "\\b(?:unleash(?:es|ed|ing)?|supercharg(?:e|es|ed|ing)|skyrocket(?:s|ed|ing)?|revolutioniz(?:e|es|ed|ing)|redefin(?:e|es|ed|ing))\\b",
+      "why": "Marketing-slop AI verb"
+    },
+    {
+      "id": "lex-underscore-foster",
+      "category": "lexical",
+      "tier": 2,
+      "weight": 5,
+      "pattern": "\\b(?:underscor(?:e|es|ed|ing)|foster(?:s|ed|ing)?|garner(?:s|ed|ing)?|spearhead(?:s|ed|ing)?|illuminat(?:e|es|ed|ing)|embark(?:s|ed|ing)?)\\b",
+      "why": "Stiff AI-preferred verb"
+    },
+    {
+      "id": "lex-pivotal-paramount",
+      "category": "lexical",
+      "tier": 2,
+      "weight": 5,
+      "pattern": "\\b(?:pivotal|paramount|multifaceted|holistic|nuanced|meticulous(?:ly)?|ever[- ]evolving|cutting[- ]edge|next[- ]gen(?:eration)?)\\b",
+      "why": "High-frequency LLM adjective"
+    },
+    {
+      "id": "lex-realm-landscape",
+      "category": "lexical",
+      "tier": 2,
+      "weight": 5,
+      "pattern": "\\b(?:in the realm of|the (?:ai|tech|digital|modern) landscape|plays a (?:crucial|vital|pivotal) role)\\b",
+      "why": "Stock AI framing phrase"
+    },
+    {
+      "id": "lex-robust",
+      "category": "lexical",
+      "tier": 2,
+      "weight": 4,
+      "pattern": "\\brobust\\b",
+      "why": "Overused AI filler adjective outside technical docs"
+    },
+    {
+      "id": "lex-ecosystem",
+      "category": "lexical",
+      "tier": 2,
+      "weight": 4,
+      "pattern": "\\becosystem\\b",
+      "why": "Overused corporate/AI noun outside technical docs"
+    },
+    {
+      "id": "lex-seamless",
+      "category": "lexical",
+      "tier": 2,
+      "weight": 5,
+      "pattern": "\\bseamless(?:ly)?\\b",
+      "why": "Classic AI marketing adjective"
+    },
+    {
+      "id": "lex-scalable",
+      "category": "lexical",
+      "tier": 2,
+      "weight": 4,
+      "pattern": "\\bscalab(?:le|ility)\\b",
+      "why": "Vague buzzword outside technical architecture"
+    },
+    {
+      "id": "lex-comprehensive",
+      "category": "lexical",
+      "tier": 2,
+      "weight": 4,
+      "pattern": "\\bcomprehensive\\b",
+      "why": "Overused LLM adjective"
+    },
+    {
+      "id": "lex-leverage",
+      "category": "lexical",
+      "tier": 2,
+      "weight": 5,
+      "pattern": "\\bleverag(?:e|es|ed|ing)\\b",
+      "why": "Corporate AI substitute for 'use'"
+    },
+    {
+      "id": "lex-streamline",
+      "category": "lexical",
+      "tier": 2,
+      "weight": 4,
+      "pattern": "\\bstreamlin(?:e|es|ed|ing)\\b",
+      "why": "Vague AI productivity verb"
+    },
+    {
+      "id": "lex-intricate",
+      "category": "lexical",
+      "tier": 2,
+      "weight": 4,
+      "pattern": "\\bintricate\\b",
+      "why": "Overused LLM adjective"
+    },
+    {
+      "id": "lex-vibrant-bustling",
+      "category": "lexical",
+      "tier": 2,
+      "weight": 5,
+      "pattern": "\\b(?:vibrant|bustling|captivating|breathtaking|boast(?:s|ing)? a)\\b",
+      "why": "Promotional brochure AI language"
+    },
+    {
+      "id": "lex-additionally",
+      "category": "lexical",
+      "tier": 2,
+      "weight": 4,
+      "pattern": "(?m)^\\s*(?:furthermore,|moreover,|additionally,)\\b",
+      "why": "Robotic essay transition adverb"
+    },
+    {
+      "id": "filler-hard-4",
+      "category": "filler",
+      "tier": 3,
+      "weight": 3,
+      "pattern": "\\b(?:really|very|just|actually)\\b",
+      "why": "Weak filler word (cut or use a stronger verb)"
+    },
+    {
+      "id": "fmt-bold-bullet",
+      "category": "formatting",
+      "tier": 3,
+      "weight": 4,
+      "pattern": "(?m)^\\s*[-*•]\\s+\\*\\*[^*\\n]{2,50}:\\*\\*",
+      "why": "Formulaic AI bold-lead bullet list"
+    },
+    {
+      "id": "fmt-double-exclaim",
+      "category": "formatting",
+      "tier": 3,
+      "weight": 4,
+      "pattern": "!{2,}",
+      "why": "Artificial enthusiasm punctuation"
+    }
+  ]
+}

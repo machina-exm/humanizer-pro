@@ -1,0 +1,29 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run Python unit tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Smoke test PostToolUse hook
+        run: |
+          set +e
+          echo '{"tool_input":{"file_path":"demo/raw-ai-essay.md"}}' | node hooks/post-write-guard.cjs
+          RAW_EXIT=$?
+          echo '{"tool_input":{"file_path":"demo/humanized-essay.md"}}' | node hooks/post-write-guard.cjs
+          CLEAN_EXIT=$?
+          test "$RAW_EXIT" -eq 2
+          test "$CLEAN_EXIT" -eq 0
