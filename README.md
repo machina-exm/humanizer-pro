@@ -28,11 +28,7 @@
 ---
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/humanizer-pro-loop-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/humanizer-pro-loop-light.png" />
-    <img alt="How humanizer-pro kills AI slop without dropping facts" src="assets/humanizer-pro-loop-light.png" width="100%" />
-  </picture>
+  <img alt="How humanizer-pro kills AI slop without dropping facts" src="assets/humanizer-pro-loop-light.png" width="100%" />
 </p>
 
 ## Why Another Humanizer?
@@ -66,11 +62,7 @@ npx skills add machina-exm/humanizer-pro -g
 ## How It Works
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/humanizer-pro-architecture-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/humanizer-pro-architecture-light.png" />
-    <img alt="Four deterministic layers behind zero-dependency slop scoring" src="assets/humanizer-pro-architecture-light.png" width="100%" />
-  </picture>
+  <img alt="Four deterministic layers behind zero-dependency slop scoring" src="assets/humanizer-pro-architecture-light.png" width="100%" />
 </p>
 
 ## Live Benchmark
@@ -78,11 +70,7 @@ npx skills add machina-exm/humanizer-pro -g
 Measured directly on [`demo/raw-ai-essay.md`](demo/raw-ai-essay.md) → [`demo/humanized-essay.md`](demo/humanized-essay.md):
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/humanizer-pro-benchmark-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/humanizer-pro-benchmark-light.png" />
-    <img alt="Live audit: 100/100 AI slop down to 0/100 with 10/10 facts intact" src="assets/humanizer-pro-benchmark-light.png" width="100%" />
-  </picture>
+  <img alt="Live audit: 100/100 AI slop down to 0/100 with 10/10 facts intact" src="assets/humanizer-pro-benchmark-light.png" width="100%" />
 </p>
 
 | Metric | Raw AI Essay | After `humanizer-pro` | Gate |
